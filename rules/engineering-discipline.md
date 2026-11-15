@@ -48,6 +48,13 @@ it silently and do not ignore it.
 - Format: report findings in a separate section, ranked by severity. Give each one:
   severity (High/Medium/Low), `file:line`, impact in one sentence, and the fix.
 
+Exception for code ownership on Claude Fable 5.2: when `~/.claude/rules/fable-5-2.md`
+applies, its "Code ownership" section permits structural improvements to code that the task
+touches, such as consolidation of duplicated code, without a request.
+
+- Do not change the behavior of an existing feature without a request.
+- Report each change that the user did not request.
+
 ## Goal-driven execution
 
 Define success criteria before starting. Loop until verified, not until it "looks done".

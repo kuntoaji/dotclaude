@@ -6,6 +6,7 @@ My personal Claude Code configuration.
 
 - `CLAUDE.md` - user-level instructions loaded in every session
 - `rules/` - user-level rules, loaded automatically from `~/.claude/rules/`
+  - `fable-5-2.md` - prompts from Anthropic's "Prompting Claude Fable 5.2" guide, applied only when the session model is Fable 5.2
 - `skills/` - user-level skills, each linked into `~/.claude/skills/`
   - `socratic-tutor` - Socratic teaching session on an explicit "teach me", "quiz me", or "drill me" request, vendored from `janestreet/agent_skills` (MIT)
 - `settings.json` - user-level settings (theme, status line)
