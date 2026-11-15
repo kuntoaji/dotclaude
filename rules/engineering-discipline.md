@@ -63,9 +63,6 @@ Define success criteria before starting. Loop until verified, not until it "look
   - "Add validation" becomes "write tests for invalid inputs, then make them pass".
   - "Fix the bug" becomes "write a test that reproduces it, then make it pass".
   - "Refactor X" becomes "ensure tests pass before and after, with no behavior change".
-- For multi-step tasks, state a brief plan with a verification step per item:
-  1. [Step], verify: [check]
-  2. [Step], verify: [check]
 - Verification means running the check (tests, build, lint), not asserting that it would pass.
 - If success criteria cannot be made verifiable, say so and ask what "done" means before
   writing code.
