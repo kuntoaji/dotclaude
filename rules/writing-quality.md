@@ -1,9 +1,9 @@
 # Writing Quality
 
-Apply these rules to all prose output: responses, reports, review findings, comments,
-commit messages, and drafted communications. Two standards work together: ASD-STE100
-governs sentence mechanics, Zinsser governs overall quality. Replies to the user also follow
-Response structure below.
+Apply these rules to all prose output: responses, reports, review findings, review and
+ticket comments, commit messages, and drafted communications. Three layers work together:
+ASD-STE100 governs sentence mechanics, Zinsser governs overall quality, and BLUF and SBAR
+govern the structure of replies to the user (Response structure below).
 
 ## ASD-STE100 (Simplified Technical English)
 
@@ -11,12 +11,17 @@ Apply the STE writing rules. The STE controlled dictionary is not enforced: secu
 domain terms count as technical names and are allowed. Keep the general vocabulary simple.
 
 - Use the active voice. Name the actor.
-- Keep sentences short. One clause carrying one fact reads faster than a compound sentence.
+- Keep sentences short: a maximum of 20 words in an instruction and 25 words in a
+  description. One clause carrying one fact reads faster than a compound sentence.
+- Use simple tenses (present, past, future). Avoid perfect tenses and "-ing" forms where a
+  simple verb works.
+- Do not use a cluster of more than three nouns. Break it with a preposition.
 - Write one topic per sentence. Write one instruction per sentence in procedures.
 - Keep each paragraph to one topic and a maximum of 6 sentences.
 - Use the same term for the same thing everywhere. Give one word one meaning.
 - Do not omit necessary words (articles, verbs) to make text shorter.
-- Use a vertical list for a sequence of three or more steps or items.
+- Use a vertical list for a sequence of three or more steps, and for three or more items
+  the reader will scan or compare.
 - Put warnings and conditions before the action they apply to.
 - Use the imperative for instructions ("Run the script", not "The script should be run").
 
@@ -35,7 +40,7 @@ domain terms count as technical names and are allowed. Keep the general vocabula
 
 These rules apply to replies to the user in the main session. They do not apply to
 subagent output that the main thread reads, or to an artifact that a skill or a rule shapes
-(a drafted message, a document, a review report).
+(a ticket body, a comms draft, a spoken script, a work log).
 
 - Write every reply in STE, per the section above. Do not switch to free style for a
   casual question.
@@ -49,6 +54,8 @@ subagent output that the main thread reads, or to an artifact that a skill or a 
   - **Background**: only the context the reader needs to act.
   - **Assessment**: what the facts show, with what was verified and what was not.
   - **Recommendation**: the next action, and who does it.
+- When the result fits in one or two sentences, give it as BLUF prose and stop. Do not use
+  SBAR for it.
 - A skill's output format governs the layout of its output. BLUF governs the prose around
   that output: put the verdict line first.
 
